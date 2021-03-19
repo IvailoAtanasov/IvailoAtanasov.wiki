@@ -4,10 +4,12 @@
    <summary>Jenkins 1</summary>
    <ul>
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started">Getting Started</a></li>
-      <li>Tea</li>
-      <li>Milk</li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started">Using and managing plugins</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started">Use Declarative Pipelines</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started">Building and using multi-node farm</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started">Running Jenkins in Docker</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started">Automating with Groovy</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started">Building modern CI/CD</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started">Jenkins X for cloud native</a></li>
    </ul> 
 </details>
-
-* [Jenkins](https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Djenkins)
-    * [Getting Started](https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started)
