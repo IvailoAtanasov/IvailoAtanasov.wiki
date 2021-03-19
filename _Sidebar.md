@@ -2,7 +2,7 @@
 
 <details>
    <summary>Jenkins 1</summary>
-   <p>[Getting Started](https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started)</p>
+   [Getting Started](https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Jenkins-Getting-Started)
 </details>
 
 * [Jenkins](https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Djenkins)
