@@ -30,3 +30,11 @@
     docker-compose up
     ```
 [Managing Jenkins](https://www.jenkins.io/doc/book/managing/)
+
+# Building applications with Freestyle Jobs
+![jenkins build](https://devopsbyravi.files.wordpress.com/2018/09/anatomy-of-build.png?w=740)
+
+
+
+
+
