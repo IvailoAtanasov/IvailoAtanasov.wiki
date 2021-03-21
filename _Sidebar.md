@@ -3,7 +3,7 @@
 <details>
    <summary>Docker</summary>
    <ul>
-      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Docker">Getting Started</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Docker-Getting-Started">Getting Started</a></li>
    </ul> 
 </details>
 
