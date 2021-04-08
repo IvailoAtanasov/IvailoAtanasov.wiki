@@ -2,7 +2,8 @@
 <details>
    <summary>Salt</summary>
    <ul>
-      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/SALT">Install master and minion</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/SALT">Initial Setup</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/SALT">Targeting minions</a></li>
    </ul> 
 </details>
 
