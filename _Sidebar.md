@@ -1,6 +1,6 @@
 **Knowledge Database**
 <details>
-   <summary>Docker</summary>
+   <summary>Salt</summary>
    <ul>
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/SALT">Install master and minion</a></li>
    </ul> 
