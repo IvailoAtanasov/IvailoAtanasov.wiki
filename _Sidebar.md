@@ -8,7 +8,7 @@
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Sample-state">Sample states</a></li>
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/blob/master/jinja-cheatsheet.sls">Jinja</a></li>
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Scheduling-States">Scheduling states</a></li>
-      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Organizing-Pillars">Organizing Pillars</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Pillars">Pillars</a></li>
    </ul> 
 </details>
 
