@@ -5,7 +5,7 @@
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Initial-Setup">Initial Setup</a></li>
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Targeting-Minions">Targeting minions</a></li>
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Organize-state-structure">Organize State Structure</a></li>
-      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Sample-state-with-dependency-execution">Sample states</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Sample-state">Sample states</a></li>
 
       
    </ul> 
