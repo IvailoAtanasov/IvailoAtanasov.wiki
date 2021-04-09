@@ -4,6 +4,8 @@
    <ul>
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Initial-Setup">Initial Setup</a></li>
       <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Targeting-Minions">Targeting minions</a></li>
+      <li><a href="https://github.com/IvailoAtanasov/IvailoAtanasov/wiki/Simple-States">Simple States</a></li>
+      
    </ul> 
 </details>
 
