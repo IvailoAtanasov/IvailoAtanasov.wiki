@@ -1,5 +1,5 @@
 ```
-# example-webserver.sls  
+# example-webserver.sls using dependencies  
 example-webserver:
   pkg.installed:
     - name: apache2
