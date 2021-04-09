@@ -10,6 +10,7 @@
     ```
 * Organize the top.sls to define state for each kind of servers  
     ```
+    #/srv/salt/top.sls
     base:
        '*':
          - apache
@@ -21,5 +22,18 @@
        '* and not G@os: Debian':
          - match: compound
          - emacs
-     ```  
+     ```    
+     or   
+     ```
+    base:
+       '*'
+         - firewall
+         - user.accounts
+       'dev*':
+         - dev.devtools
+       '*db'
+         - db.dataaseconfig
+       '*web*':
+         - web.webserver
+     ```
 > Note the "- match" specify pattern for matching. For example compound, or grains, or nodegroup
